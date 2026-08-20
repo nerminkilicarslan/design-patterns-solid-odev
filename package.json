@@ -1,0 +1,37 @@
+{
+  "name": "design-patterns-solid-odev",
+  "version": "1.0.0",
+  "description": "SOLID prensipleri ve Tasarım Desenleri - uygulamalı örnek projeler",
+  "private": true,
+  "scripts": {
+    "build": "tsc --noEmit",
+
+    "srp": "ts-node solid/01-single-responsibility/good.ts",
+    "srp:bad": "ts-node solid/01-single-responsibility/bad.ts",
+    "ocp": "ts-node solid/02-open-closed/good.ts",
+    "ocp:bad": "ts-node solid/02-open-closed/bad.ts",
+    "lsp": "ts-node solid/03-liskov-substitution/good.ts",
+    "lsp:bad": "ts-node solid/03-liskov-substitution/bad.ts",
+    "isp": "ts-node solid/04-interface-segregation/good.ts",
+    "isp:bad": "ts-node solid/04-interface-segregation/bad.ts",
+    "dip": "ts-node solid/05-dependency-inversion/good.ts",
+    "dip:bad": "ts-node solid/05-dependency-inversion/bad.ts",
+
+    "factory": "ts-node design-patterns/01-factory/good.ts",
+    "factory:bad": "ts-node design-patterns/01-factory/bad.ts",
+    "strategy": "ts-node design-patterns/02-strategy/good.ts",
+    "strategy:bad": "ts-node design-patterns/02-strategy/bad.ts",
+    "observer": "ts-node design-patterns/03-observer/good.ts",
+    "repository": "ts-node design-patterns/04-repository/good.ts",
+    "repository:bad": "ts-node design-patterns/04-repository/bad.ts",
+    "di": "ts-node design-patterns/05-dependency-injection/good.ts",
+    "di:bad": "ts-node design-patterns/05-dependency-injection/bad.ts",
+    "singleton": "ts-node design-patterns/06-singleton/good.ts",
+    "singleton:bad": "ts-node design-patterns/06-singleton/bad.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "ts-node": "^10.9.2",
+    "@types/node": "^20.14.10"
+  }
+}
