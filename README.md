@@ -81,20 +81,6 @@ feat(patterns): Singleton örnek projesini ekle
 docs: ana README'yi tamamla
 ```
 
-GitHub'a yüklemek için:
-
-```bash
-git init
-git add .
-git commit -m "chore: proje iskeletini oluştur"
-git branch -M main
-git remote add origin <REPO_URL>
-git push -u origin main
-```
-
-> Not: Yukarıdaki geçmiş, konuları ayrı ayrı çalışıp her birini kendi
-> commit'i ile eklemek isteyenler için bir şablondur — tek seferde de
-> commit'leyip GitHub'a gönderebilirsiniz.
 
 ## Kavramlar Arası İlişkiler
 
