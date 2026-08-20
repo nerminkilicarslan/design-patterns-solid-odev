@@ -60,27 +60,6 @@ Derleme/tip kontrolü için:
 npm run build
 ```
 
-## Git / GitHub Çalışma Prensibi
-
-Bu repo, ödev gereksinimlerine uygun şekilde küçük ve anlamlı commit'ler
-halinde geliştirilmiştir. Önerilen commit akışı:
-
-```
-chore: proje iskeletini oluştur (tsconfig, package.json)
-feat(solid): SRP örnek projesini ekle
-feat(solid): OCP örnek projesini ekle
-feat(solid): LSP örnek projesini ekle
-feat(solid): ISP örnek projesini ekle
-feat(solid): DIP örnek projesini ekle
-feat(patterns): Factory örnek projesini ekle
-feat(patterns): Strategy örnek projesini ekle
-feat(patterns): Observer örnek projesini ekle
-feat(patterns): Repository örnek projesini ekle
-feat(patterns): Dependency Injection örnek projesini ekle
-feat(patterns): Singleton örnek projesini ekle
-docs: ana README'yi tamamla
-```
-
 
 ## Kavramlar Arası İlişkiler
 
